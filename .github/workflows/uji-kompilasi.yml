@@ -1,0 +1,16 @@
+name: C++ Compiler Test
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Mengambil blueprint dari brankas (Checkout)
+      uses: actions/checkout@v4
+
+    - name: Menguji kompilasi kode mahasiswa.cpp
+      run: g++ mahasiswa.cpp -o program_uji
